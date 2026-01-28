@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #000000b9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* PHONE FRAME */
+.phone {
+    width: 360px;
+    height: 640px;
+    background: #fff;
+    border-radius: 30px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.13);
+}
+
+/* HEADER */
+.header {
+    background: #075E54;
+    color: white;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px;
+}
+
+.title {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.icons span {
+    margin-left: 15px;
+}
+
+.tabs {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+}
+
+.tabs span {
+    opacity: 0.7;
+}
+
+.tabs .active {
+    opacity: 1;
+    border-bottom: 3px solid white;
+    padding-bottom: 5px;
+}
+
+/* CHAT LIST */
+.chat-list {
+    padding-bottom: 80px;
+}
+
+.chat {
+    display: flex;
+    align-items: center
+}
+.avatar {
+    width: 48px;
+    height: 48px;
+    background: #ccc;
+    border-radius: 50%;
+}
+
+.avatar.online {
+    border: 3px solid #25D366;
+}
+
+.chat-text {
+    flex: 1;
+    margin-left: 10px;
+}
+
+.name {
+    font-weight: bold;
+}
+
+.msg {
+    font-size: 14px;
+    color: #667781;
+    margin-top: 3px;
+}
+
+.time {
+    font-size: 12px;
+    color: gray;
+}
+
+/* UNREAD BADGE */
+.badge {
+    background: #25D366;
+    color: white;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+}
+
+/* FLOAT BUTTON */
+.fab {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    color: white;
+    font-size: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
